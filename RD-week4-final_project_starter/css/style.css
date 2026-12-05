@@ -1,3 +1,4 @@
+/* 1. Chế độ xem di động mặc định (Mobile-first) */
 html {
   scroll-behavior: smooth;
 }
@@ -53,6 +54,7 @@ footer {
   padding: 12px;
 }
 
+/* 2. Chế độ xem máy tính bảng (từ 772px trở lên) */
 @media screen and (min-width: 772px) {
   .grid {
     grid-template-columns: 1fr 1fr;
@@ -68,6 +70,7 @@ footer {
   }
 }
 
+/* 3. Chế độ xem màn hình lớn (từ 992px trở lên) */
 @media screen and (min-width: 992px) {
   figure:nth-child(3n) {
     grid-column: 1 / -1;
@@ -78,12 +81,15 @@ footer {
     border-radius: 0;
   }
 }
+
+/* 4. Giảm chuyển động (Reduced Motion) */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
 }
 
+/* 5. Bảng màu tối (Dark Mode) */
 @media (prefers-color-scheme: dark) {
   body {
     background-color: #121212;
