@@ -1,1 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
 
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dragon-Type Vault | Gallery</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to Main Content</a>
+
+  <header>
+    <div class="header-inner">
+      <p class="site-title"><strong>Dragon-Type Vault</strong></p>
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+          <li><a href="details.html">Lore & Details</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <h1>Dragon-Type Pokémon Gallery</h1>
+    <p>Use the interactive filter buttons below to sort between Pseudo-Legendary Pokémon and the Legendary Tao Trio. The grid shifts from 1 column on mobile to 2 columns on tablet and 3 columns on desktop.</p>
+
+    <div class="filter-bar" role="group" aria-label="Filter Pokémon by classification">
+      <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All (9)</button>
+      <button type="button" class="filter-btn" data-filter="pseudo" aria-pressed="false">Pseudo-Legendaries (6)</button>
+      <button type="button" class="filter-btn" data-filter="legendary" aria-pressed="false">Tao Trio Legendaries (3)</button>
+    </div>
+
+    <p id="filter-status" aria-live="polite">Showing 9 Dragon-type Pokémon.</p>
+
+    <div class="gallery-grid">
+      <figure class="gallery-card" data-category="pseudo">
+        <img src="../RD-week4-final_project_starter/images/1.jpg" alt="Salamence, a blue four-legged Dragon and Flying Pokémon with large red wings">
+        <figcaption>Salamence</figcaption>
+        <span class="badge">Dragon / Flying • Hoenn</span>
+      </figure>
+
+      <figure class="gallery-card" data-category="pseudo">
+        <img src="../RD-week4-final_project_starter/images/2.jpg" alt="Dragonite, a friendly orange bipedal Dragon Pokémon with small green-lined wings">
+        <figcaption>Dragonite</figcaption>
+        <span class="badge">Dragon / Flying • Kanto</span>
+      </figure>
+
+      <figure class="gallery-card" data-category="pseudo">
+        <img src="../RD-week4-final_project_starter/images/3.jpg" alt="Garchomp, a dark blue and red land-shark Dragon and Ground Pokémon with finned arms">
+        <figcaption>Garchomp</figcaption>
+        <span class="badge">Dragon / Ground • Sinnoh</span>
+      </figure>
+
+      <figure class="gallery-card" data-category="pseudo">
+        <img src="../RD-week4-final_project_starter/images/4.jpg" alt="Hydreigon, a dark blue and black three-headed hydra Dragon Pokémon with magenta accents">
+        <figcaption>Hydreigon</figcaption>
+        <span class="badge">Dark / Dragon • Unova</span>
+      </figure>
+
+      <figure class="gallery-card" data-category="pseudo">
+        <img src="../RD-week4-final_project_starter/images/5.jpg" alt="Goodra, a gentle purple Dragon Pokémon with long horns and green spots">
+        <figcaption>Goodra</figcaption>
+        <span class="badge">Pure Dragon • Kalos</span>
+      </figure>
+
+      <figure class="gallery-card" data-category="legendary">
+        <img src="../RD-week4-final_project_starter/images/6.jpg" alt="Reshiram, the Legendary white Dragon and Fire Pokémon with wide feathered wings">
+        <figcaption>Reshiram</figcaption>
+        <span class="badge">Dragon / Fire • Legendary</span>
+      </figure>
+
+      <figure class="gallery-card" data-category="legendary">
+        <img src="../RD-week4-final_project_starter/images/7.jpg" alt="Zekrom, the Legendary black Dragon and Electric Pokémon with a turbine tail">
+        <figcaption>Zekrom</figcaption>
+        <span class="badge">Dragon / Electric • Legendary</span>
+      </figure>
+
+      <figure class="gallery-card" data-category="legendary">
+        <img src="../RD-week4-final_project_starter/images/8.jpg" alt="Kyurem, the Legendary grey and ice-covered Dragon and Ice Pokémon">
+        <figcaption>Kyurem</figcaption>
+        <span class="badge">Dragon / Ice • Legendary</span>
+      </figure>
+
+      <figure class="gallery-card" data-category="pseudo">
+        <img src="../RD-week4-final_project_starter/images/9.jpg" alt="Dragapult, a teal and black stealth-dragon Ghost and Dragon Pokémon">
+        <figcaption>Dragapult</figcaption>
+        <span class="badge">Dragon / Ghost • Galar</span>
+      </figure>
+    </div>
+  </main>
+
+  <footer>
+    <p>Web Design for Everybody Capstone Project • <a href="#main-content">Back to Top</a></p>
+  </footer>
+</body>
+
+</html>
