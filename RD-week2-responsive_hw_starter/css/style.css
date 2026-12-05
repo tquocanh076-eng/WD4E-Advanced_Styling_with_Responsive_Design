@@ -42,31 +42,22 @@ div{
   margin: 5px;
   padding: 2px;
 }
+@media screen and (min-width: 772px) {
+  div {
+    display: inline-block;
+    width: 45vw;
+  }
 
+  img {
+    max-height: 30vh;
+  }
+}
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+@media screen and (min-width: 998px) {
+  div {
+    width: 30vw;
+  }
+}
 
 
 /* 
